@@ -1,0 +1,156 @@
+1. CLAUDE.md — give Claude persistent context:
+create a CLAUDE.md file in your repo root
+Claude reads it automatically when working on your project
+
+include:
+  - project overview
+  - coding conventions
+  - architecture decisions
+  - commands to run tests
+  - file structure explanation
+
+example CLAUDE.md:
+  # Project Overview
+  This is a railway route planner
+  
+  # Stack
+  Python, pandas, networkx
+  
+  # Run tests
+  pytest tests/
+  
+  # Conventions
+  - use snake_case
+  - all functions must have docstrings
+
+2. Claude Code — terminal based agent:
+bash# install Claude Code
+npm install -g @anthropic-ai/claude-code
+
+# run in your project
+cd your_project
+claude
+
+# Claude can then:
+  read your entire codebase
+  run commands
+  edit files
+  run tests
+  fix errors automatically
+```
+
+---
+
+## 3. Git branches + parallel Claude:
+```
+the tweet likely refers to:
+
+open multiple Claude conversations
+each on a different git branch
+working on different features simultaneously
+
+branch 1 → Claude working on feature A
+branch 2 → Claude working on feature B
+branch 3 → Claude fixing bugs
+
+all in parallel → merge when done ✅
+
+much faster than sequential development
+```
+
+---
+
+## 4. Subagents — Claude spawning Claude:
+```
+one Claude instance acts as orchestrator
+spawns subagents for specific tasks
+
+orchestrator:
+  "build me a web scraper with tests and docs"
+  
+subagent 1 → writes scraper code
+subagent 2 → writes tests
+subagent 3 → writes documentation
+
+all running in parallel ✅
+```
+
+This is what the Anthropic API in artifacts enables — Claude calling Claude!
+
+---
+
+## 5. Custom skills — teach Claude workflows:
+```
+create skill files that Claude reads
+containing best practices for specific tasks
+
+/skills/
+  python-testing.md    ← how you like tests written
+  git-workflow.md      ← your git conventions
+  code-review.md       ← what to look for in reviews
+  deployment.md        ← how to deploy your project
+
+Claude reads these and follows your conventions ✅
+```
+
+---
+
+## 6. Environment setup for max productivity:
+```
+terminal setup:
+  Claude Code in terminal          ← file access
+  claude.ai in browser             ← conversation
+
+workflow:
+  browser Claude → plan architecture
+  terminal Claude → implement it
+  browser Claude → review and improve
+
+7. Practical parallel workflow with git:
+bash# main branch — stable code
+git checkout main
+
+# branch 1 — Claude works on feature
+git checkout -b feature-login
+# open Claude conversation 1
+# paste code, work on login feature
+
+# branch 2 — Claude works on another feature
+git checkout -b feature-dashboard  
+# open Claude conversation 2
+# paste code, work on dashboard
+
+# review both → merge best results
+git merge feature-login
+git merge feature-dashboard
+```
+
+---
+
+## 8. Most impactful things to do right now:
+```
+1. create CLAUDE.md in your projects    ← instant improvement
+2. install Claude Code                  ← file access, run commands
+3. use multiple conversations           ← parallel work
+4. give Claude your full codebase       ← better context
+5. use artifacts for throwaway code     ← faster prototyping
+```
+
+---
+
+## Best prompting practices:
+```
+❌ "fix my code"
+✅ "fix my code, here is the full file,
+    the error is X, I expect Y behaviour,
+    I've already tried Z"
+
+❌ "write a sorting algorithm"
+✅ "write a merge sort in Python,
+    with type hints, docstrings,
+    and unit tests using pytest,
+    following PEP8 conventions"
+
+❌ one long conversation
+✅ fresh conversation per task
+   (Claude works better with focused context)
